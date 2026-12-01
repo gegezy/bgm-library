@@ -1,0 +1,22 @@
+[
+  {
+    "id": "mixkit_01",
+    "name": "治愈的清晨",
+    "style": "治愈",
+    "duration": 120,
+    "preview_url": "https://assets.mixkit.co/music/preview/mixkit-a-warm-welcome-1.mp3",
+    "download_url": "https://assets.mixkit.co/music/preview/mixkit-a-warm-welcome-1.mp3",
+    "source": "Mixkit",
+    "license": "Mixkit Free License"
+  },
+  {
+    "id": "mixkit_02",
+    "name": "钢琴独白",
+    "style": "钢琴",
+    "duration": 150,
+    "preview_url": "https://assets.mixkit.co/music/preview/mixkit-driving-ambition-32.mp3",
+    "download_url": "https://assets.mixkit.co/music/preview/mixkit-driving-ambition-32.mp3",
+    "source": "Mixkit",
+    "license": "Mixkit Free License"
+  }
+]
